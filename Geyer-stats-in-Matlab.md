@@ -1,6 +1,6 @@
 initseq and initseq_vec are directly translated from the R contributed CRAN package [mcmc](https://github.com/cjgeyer/mcmc) by Charles Geyer, which computes his initial sequence variance estimators following [Geyer 1992](http://www.jstor.org/stable/2246094).
 
-Usage:
+## Usage:
 
 `[gamma_0,gamma_pos,gamma_dec,gamma_con,var_pos,var_dec,var_con] = initseq(x)`
 

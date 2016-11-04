@@ -2,8 +2,7 @@ initseq and initseq_vec are directly translated from the R contributed CRAN pack
 
 Usage:
 
-'function [gamma_0,gamma_pos,gamma_dec,gamma_con,var_pos,var_dec,var_con] ...
-    = initseq(x)'
+'function [gamma_0,gamma_pos,gamma_dec,gamma_con,var_pos,var_dec,var_con] = initseq(x)'
 
 See the help information in the [initseq.m](https://github.com/bmperrea/KitaevSL/blob/master/geyer_stats/initseq.m) file.
 

@@ -2,7 +2,7 @@ initseq and initseq_vec are directly translated from the R contributed CRAN pack
 
 Usage:
 
-'[gamma_0,gamma_pos,gamma_dec,gamma_con,var_pos,var_dec,var_con] = initseq(x)'
+`[gamma_0,gamma_pos,gamma_dec,gamma_con,var_pos,var_dec,var_con] = initseq(x)`
 
 See the help information in the [initseq.m](https://github.com/bmperrea/KitaevSL/blob/master/geyer_stats/initseq.m) file.
 
@@ -10,6 +10,6 @@ See the help information in the [initseq.m](https://github.com/bmperrea/KitaevSL
 
 See the help information in the [initseq_veq.m](https://github.com/bmperrea/KitaevSL/blob/master/geyer_stats/initseq_vec.m) file.
 
-To compile these on your own machine simply run 'mex initseq_vec.c'
+To compile these on your own machine simply run `mex initseq_vec.c`
 
-Note that although 'initseq_vec' will run on columns of a matrix, it is not any faster than a simple loop over the columns.
+Note that although `initseq_vec` will run on columns of a matrix, it is not any faster than a simple loop over the columns.

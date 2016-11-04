@@ -14,7 +14,7 @@ See the help information in the [initseq_c_veq.m](https://github.com/bmperrea/Ki
 
 To compile these on your own machine simply run `mex initseq_c_vec.c`
 
-In place of compiling the C code there are versions `initseq_matlab.m' and 'initseq_matlab_vec.m' that compete in run time with the mex files, but have the advantage of only relying on standard Matlab.
+In place of compiling the C code there are versions `initseq_matlab.m` and `initseq_matlab_vec.m` that compete in run time with the mex files, but have the advantage of only relying on standard Matlab.
 
 Note that although `initseq_vec` will run on columns of a matrix, it is not any faster than a simple loop over the columns.
 In practice, one usually runs the analysis on batch means. If performance becomes an issue you may find it faster to compute batch means on the fly before giving them to `initseq`. This can be achieved simply by 
